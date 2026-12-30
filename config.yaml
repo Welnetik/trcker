@@ -1,0 +1,113 @@
+# =============== МОНИТОРИНГ ПОДАРКОВ ===============
+
+collection_delay_seconds: 0.20
+poll_interval_seconds: 0.05
+
+# Пустой список = автоматический мониторинг всех коллекций
+collections: []
+
+# Фильтры продавца
+max_level: 2
+supply_threshold: 3
+stale_minutes_threshold: 30
+max_nft_gifts: 5
+
+max_floor_overprice_ratio: null
+max_collection_floor: 17000
+
+unknown_level_policy: "allow"
+
+# ОБЯЗАТЕЛЬНО НАЛИЧИЕ USERNAME
+require_username: true
+
+# Не требовать другие подарки в профиле
+require_gift_on_profile: false
+require_exact_gift_on_profile: false
+
+# Использовать проверку профиля для ссылки, если доступна
+use_profile_gift_link: true
+
+# Поиск владельцев
+enable_global_search: false
+enable_slug_probing: true
+global_search_rate_limit: 0.5
+
+# Цена
+max_price_stars: 17000
+
+# Дополнительные фильтры
+require_cyrillic: false
+
+timezone: "Europe/Moscow"
+
+# Торг
+offer_discount: 50
+message_template: ""
+
+# Кэш продавцов
+seller_cache_ttl_hours: 6
+
+# Не ограничивать повторные лоты одного продавца
+seller_cooldown_hours: 0
+
+# Рассылка
+distribute_leads_round_robin: false
+rate_limit_messages_per_second: 0
+
+database_path: "gifts_monitor.db"
+
+
+# =============== UPGRADE MONITOR ===============
+
+enable_upgrades: true
+
+upgrade_catalog_refresh_seconds: 3600
+upgrade_poll_interval: 6.0
+upgrade_models_per_batch: 6
+upgrade_max_probes_per_cycle: 15
+
+upgrade_max_level: 2
+upgrade_owner_max_gifts: 5
+upgrade_unknown_gifts_policy: "skip"
+upgrade_owner_cache_ttl: 6.0
+
+upgrade_message_template: ""
+
+
+# =============== ПОДПИСКИ ===============
+
+trial_hours: 6
+
+team_invite_link: "https://t.me/+your_team_invite_link"
+reviews_chat_link: ""
+
+tariffs:
+  market:
+    "6h": 0.2
+    "1d": 0.5
+    "3d": 1.0
+    "7d": 1.9
+    "30d": 4.0
+    "forever": 5.0
+
+  upgrades:
+    "6h": 0.2
+    "1d": 0.5
+    "3d": 1.0
+    "7d": 1.9
+    "30d": 4.0
+    "forever": 5.0
+
+  both:
+    "6h": 0.3
+    "1d": 0.7
+    "3d": 1.5
+    "7d": 3.0
+    "30d": 6.0
+    "forever": 7.5
+
+  team:
+    "access": 0.5
+
+owner_chat_id: 534069614
+admin_username: "crazyfuckin"
